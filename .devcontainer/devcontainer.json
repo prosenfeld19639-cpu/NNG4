@@ -25,7 +25,6 @@
   "remoteUser": "node",
   "containerUser": "node",
 
-  "runArgs": ["--cap-drop=ALL", "--security-opt=no-new-privileges:true"],
 
   // the game server, see `start-server.sh`
   "forwardPorts": [3000],
